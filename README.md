@@ -1,5 +1,8 @@
 # Arduino Memory Game
 
+## Video Demo
+Link: https://youtube.com/shorts/t5f1BXiRBTM?feature=share
+
 ## Project Overview
 Five LEDs flash a random pattern, and the player repeats it on five push buttons.
 Each button has a 10 kΩ pull-down resistor so the Arduino reads a clean on or off signal.
